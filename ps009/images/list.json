@@ -20,6 +20,11 @@
     "url": "https://roobi.radxa.com/ps009/images/Armbian_24.8.2_Rock-5-itx_jammy_vendor_6.1.75.json"
   },
   {
+    "uuid": "66ac156d8431485dbd5998f1d3965389",
+    "name": "Armbian Trixie Server / CLI",
+    "url": "https://raw.githubusercontent.com/cyvb/roobi-config/refs/heads/dev/ps009/images/Armbian_26.2.1_Rock-5-itx_trixie_vendor_6.1.115_minimal.json"
+  },
+  {
     "uuid": "1791ef3f8ea9432590320c106071f1f3",
     "name": "Ubuntu Desktop",
     "url": "https://roobi.radxa.com/ps009/images/ubuntu-24.04-preinstalled-desktop-arm64-rock-5-itx-v2.3.2.json"
